@@ -1,0 +1,20 @@
+# Ignore IDE settings
+.idea/
+*.iml
+
+# Ignore build outputs
+/target/
+
+# Ignore local properties
+*.log
+*.db
+*.sql
+*.mv.db
+*.trace.db
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore user secrets
+application.properties
